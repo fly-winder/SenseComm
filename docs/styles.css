@@ -1465,6 +1465,44 @@ pre code {
   font-size: 1.06rem;
 }
 
+.publication-list {
+  width: min(100%, 980px);
+  margin: 0 auto;
+  border-top: 1px solid #dfe8f3;
+}
+
+.publication-item {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: 10px;
+  padding: 20px 0;
+  border-bottom: 1px solid #dfe8f3;
+}
+
+.publication-number {
+  color: #0088b5;
+  font-weight: 600;
+  line-height: 1.7;
+}
+
+.publication-citation {
+  margin: 0;
+  color: #334155;
+  line-height: 1.7;
+  text-align: left;
+}
+
+.publication-citation strong {
+  color: #111827;
+}
+
+.publication-source {
+  color: #007fae;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .download-button {
   min-width: 220px;
   border-color: transparent;
